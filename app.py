@@ -75,7 +75,7 @@ def index():
             return render_template('result.html', reviews=reviews[0:(len(reviews)-1)])
         except Exception as e:
             logging.info(e)
-            return 'something is wrong'
+            return "something went wrong"
     # return render_template('results.html')
 
     else:
@@ -83,4 +83,4 @@ def index():
 
 
 if __name__=="__main__":
-    app.run(host="0.0.0.0")
+    app.run(host="0.0.0.0",port=5000)
